@@ -1,0 +1,30 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 2200,
+    "deviceScaleFactor": 1.5
+  },
+  "waitMs": 1200,
+  "shots": [
+    {
+      "type": "fullPage",
+      "file": "page-full.png",
+      "alt": "专题页整页长图",
+      "waitMs": 1200
+    },
+    {
+      "type": "selector",
+      "selector": ".hero",
+      "file": "page-hero.png",
+      "alt": "专题页首屏"
+    },
+    {
+      "type": "selector",
+      "selector": "#cc-arch-knowledge-mount",
+      "file": "page-knowledge-graph.png",
+      "alt": "架构知识图谱",
+      "block": "center",
+      "waitMs": 900
+    }
+  ]
+}

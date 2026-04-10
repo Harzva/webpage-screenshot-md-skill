@@ -1,0 +1,4 @@
+interface:
+  display_name: "Webpage Screenshot MD"
+  short_description: "Capture webpage sections and insert Markdown image blocks."
+  default_prompt: "Use this skill when a page or local site needs reusable section screenshots and Markdown image insertion."
